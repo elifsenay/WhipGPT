@@ -6,7 +6,7 @@ that lets you whip your AI into action.
 
 ## Download
 
-[Download the latest version](https://github.com/elifsenay/WhipGPT/releases/latest)
+[Download WhipGPT v1.0.0 for Windows (x64, ZIP)](https://github.com/elifsenay/WhipGPT/releases/download/v1.0.0/WhipGPT-v1.0.0-win-x64.zip)
 
 Extract the ZIP and run WhipGPT.exe. No installation needed.
 
